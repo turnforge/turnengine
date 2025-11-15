@@ -26,14 +26,14 @@ from google.protobuf import timestamp_pb2 as google_dot_protobuf_dot_timestamp__
 from turnengine.v1.models import models_pb2 as turnengine_dot_v1_dot_models_dot_models__pb2
 
 
-DESCRIPTOR = _descriptor_pool.Default().AddSerializedFile(b'\n(turnengine/v1/services/coordinator.proto\x12\rturnengine.v1\x1a\x1fgoogle/protobuf/timestamp.proto\x1a!turnengine/v1/models/models.proto2\xb4\x03\n\x12\x43oordinatorService\x12]\n\x0eSubmitProposal\x12$.turnengine.v1.SubmitProposalRequest\x1a%.turnengine.v1.SubmitProposalResponse\x12r\n\x15GetPendingValidations\x12+.turnengine.v1.GetPendingValidationsRequest\x1a,.turnengine.v1.GetPendingValidationsResponse\x12\x63\n\x10SubmitValidation\x12&.turnengine.v1.SubmitValidationRequest\x1a\'.turnengine.v1.SubmitValidationResponse\x12\x66\n\x11GetProposalStatus\x12\'.turnengine.v1.GetProposalStatusRequest\x1a(.turnengine.v1.GetProposalStatusResponseB\xbd\x01\n\x11\x63om.turnengine.v1B\x10\x43oordinatorProtoP\x01ZAgithub.com/panyam/turnengine/engine/gen/go/turnengine/v1/services\xa2\x02\x03TXX\xaa\x02\rTurnengine.V1\xca\x02\rTurnengine\\V1\xe2\x02\x19Turnengine\\V1\\GPBMetadata\xea\x02\x0eTurnengine::V1b\x06proto3')
+DESCRIPTOR = _descriptor_pool.Default().AddSerializedFile(b'\n(turnengine/v1/services/coordinator.proto\x12\rturnengine.v1\x1a\x1fgoogle/protobuf/timestamp.proto\x1a!turnengine/v1/models/models.proto2\xb4\x03\n\x12\x43oordinatorService\x12]\n\x0eSubmitProposal\x12$.turnengine.v1.SubmitProposalRequest\x1a%.turnengine.v1.SubmitProposalResponse\x12r\n\x15GetPendingValidations\x12+.turnengine.v1.GetPendingValidationsRequest\x1a,.turnengine.v1.GetPendingValidationsResponse\x12\x63\n\x10SubmitValidation\x12&.turnengine.v1.SubmitValidationRequest\x1a\'.turnengine.v1.SubmitValidationResponse\x12\x66\n\x11GetProposalStatus\x12\'.turnengine.v1.GetProposalStatusRequest\x1a(.turnengine.v1.GetProposalStatusResponseB\xc0\x01\n\x11\x63om.turnengine.v1B\x10\x43oordinatorProtoP\x01ZDgithub.com/turnforge/turnengine/engine/gen/go/turnengine/v1/services\xa2\x02\x03TXX\xaa\x02\rTurnengine.V1\xca\x02\rTurnengine\\V1\xe2\x02\x19Turnengine\\V1\\GPBMetadata\xea\x02\x0eTurnengine::V1b\x06proto3')
 
 _globals = globals()
 _builder.BuildMessageAndEnumDescriptors(DESCRIPTOR, _globals)
 _builder.BuildTopDescriptorsAndMessages(DESCRIPTOR, 'turnengine.v1.services.coordinator_pb2', _globals)
 if not _descriptor._USE_C_DESCRIPTORS:
   _globals['DESCRIPTOR']._loaded_options = None
-  _globals['DESCRIPTOR']._serialized_options = b'\n\021com.turnengine.v1B\020CoordinatorProtoP\001ZAgithub.com/panyam/turnengine/engine/gen/go/turnengine/v1/services\242\002\003TXX\252\002\rTurnengine.V1\312\002\rTurnengine\\V1\342\002\031Turnengine\\V1\\GPBMetadata\352\002\016Turnengine::V1'
+  _globals['DESCRIPTOR']._serialized_options = b'\n\021com.turnengine.v1B\020CoordinatorProtoP\001ZDgithub.com/turnforge/turnengine/engine/gen/go/turnengine/v1/services\242\002\003TXX\252\002\rTurnengine.V1\312\002\rTurnengine\\V1\342\002\031Turnengine\\V1\\GPBMetadata\352\002\016Turnengine::V1'
   _globals['_COORDINATORSERVICE']._serialized_start=128
   _globals['_COORDINATORSERVICE']._serialized_end=564
 # @@protoc_insertion_point(module_scope)

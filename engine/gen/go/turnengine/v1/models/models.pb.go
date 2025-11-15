@@ -1495,8 +1495,8 @@ const file_turnengine_v1_models_models_proto_rawDesc = "" +
 	"\x19PROPOSAL_PHASE_FINALIZING\x10\x03\x12\x1c\n" +
 	"\x18PROPOSAL_PHASE_COMMITTED\x10\x04\x12\x1b\n" +
 	"\x17PROPOSAL_PHASE_REJECTED\x10\x05\x12\x1a\n" +
-	"\x16PROPOSAL_PHASE_TIMEOUT\x10\x06B\xb6\x01\n" +
-	"\x11com.turnengine.v1B\vModelsProtoP\x01Z?github.com/panyam/turnengine/engine/gen/go/turnengine/v1/models\xa2\x02\x03TXX\xaa\x02\rTurnengine.V1\xca\x02\rTurnengine\\V1\xe2\x02\x19Turnengine\\V1\\GPBMetadata\xea\x02\x0eTurnengine::V1b\x06proto3"
+	"\x16PROPOSAL_PHASE_TIMEOUT\x10\x06B\xb9\x01\n" +
+	"\x11com.turnengine.v1B\vModelsProtoP\x01ZBgithub.com/turnforge/turnengine/engine/gen/go/turnengine/v1/models\xa2\x02\x03TXX\xaa\x02\rTurnengine.V1\xca\x02\rTurnengine\\V1\xe2\x02\x19Turnengine\\V1\\GPBMetadata\xea\x02\x0eTurnengine::V1b\x06proto3"
 
 var (
 	file_turnengine_v1_models_models_proto_rawDescOnce sync.Once

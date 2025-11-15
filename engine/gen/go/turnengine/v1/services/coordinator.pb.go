@@ -7,7 +7,7 @@
 package services
 
 import (
-	models "github.com/panyam/turnengine/engine/gen/go/turnengine/v1/models"
+	models "github.com/turnforge/turnengine/engine/gen/go/turnengine/v1/models"
 	protoreflect "google.golang.org/protobuf/reflect/protoreflect"
 	protoimpl "google.golang.org/protobuf/runtime/protoimpl"
 	_ "google.golang.org/protobuf/types/known/timestamppb"
@@ -31,8 +31,8 @@ const file_turnengine_v1_services_coordinator_proto_rawDesc = "" +
 	"\x0eSubmitProposal\x12$.turnengine.v1.SubmitProposalRequest\x1a%.turnengine.v1.SubmitProposalResponse\x12r\n" +
 	"\x15GetPendingValidations\x12+.turnengine.v1.GetPendingValidationsRequest\x1a,.turnengine.v1.GetPendingValidationsResponse\x12c\n" +
 	"\x10SubmitValidation\x12&.turnengine.v1.SubmitValidationRequest\x1a'.turnengine.v1.SubmitValidationResponse\x12f\n" +
-	"\x11GetProposalStatus\x12'.turnengine.v1.GetProposalStatusRequest\x1a(.turnengine.v1.GetProposalStatusResponseB\xbd\x01\n" +
-	"\x11com.turnengine.v1B\x10CoordinatorProtoP\x01ZAgithub.com/panyam/turnengine/engine/gen/go/turnengine/v1/services\xa2\x02\x03TXX\xaa\x02\rTurnengine.V1\xca\x02\rTurnengine\\V1\xe2\x02\x19Turnengine\\V1\\GPBMetadata\xea\x02\x0eTurnengine::V1b\x06proto3"
+	"\x11GetProposalStatus\x12'.turnengine.v1.GetProposalStatusRequest\x1a(.turnengine.v1.GetProposalStatusResponseB\xc0\x01\n" +
+	"\x11com.turnengine.v1B\x10CoordinatorProtoP\x01ZDgithub.com/turnforge/turnengine/engine/gen/go/turnengine/v1/services\xa2\x02\x03TXX\xaa\x02\rTurnengine.V1\xca\x02\rTurnengine\\V1\xe2\x02\x19Turnengine\\V1\\GPBMetadata\xea\x02\x0eTurnengine::V1b\x06proto3"
 
 var file_turnengine_v1_services_coordinator_proto_goTypes = []any{
 	(*models.SubmitProposalRequest)(nil),         // 0: turnengine.v1.SubmitProposalRequest

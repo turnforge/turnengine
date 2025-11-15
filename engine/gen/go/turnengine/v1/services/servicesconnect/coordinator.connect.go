@@ -8,8 +8,8 @@ import (
 	connect "connectrpc.com/connect"
 	context "context"
 	errors "errors"
-	models "github.com/panyam/turnengine/engine/gen/go/turnengine/v1/models"
-	services "github.com/panyam/turnengine/engine/gen/go/turnengine/v1/services"
+	models "github.com/turnforge/turnengine/engine/gen/go/turnengine/v1/models"
+	services "github.com/turnforge/turnengine/engine/gen/go/turnengine/v1/services"
 	http "net/http"
 	strings "strings"
 )

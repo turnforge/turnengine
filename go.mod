@@ -1,4 +1,4 @@
-module github.com/panyam/turnengine
+module github.com/turnforge/turnengine
 
 go 1.24.0
 

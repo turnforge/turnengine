@@ -4,8 +4,8 @@ import (
 	"fmt"
 	"time"
 
-	v1 "github.com/panyam/turnengine/engine/gen/go/turnengine/v1/models"
-	"github.com/panyam/turnengine/engine/storage"
+	v1 "github.com/turnforge/turnengine/engine/gen/go/turnengine/v1/models"
+	"github.com/turnforge/turnengine/engine/storage"
 	"google.golang.org/protobuf/proto"
 	"google.golang.org/protobuf/types/known/timestamppb"
 )

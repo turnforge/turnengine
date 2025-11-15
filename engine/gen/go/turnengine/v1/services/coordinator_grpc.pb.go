@@ -8,7 +8,7 @@ package services
 
 import (
 	context "context"
-	models "github.com/panyam/turnengine/engine/gen/go/turnengine/v1/models"
+	models "github.com/turnforge/turnengine/engine/gen/go/turnengine/v1/models"
 	grpc "google.golang.org/grpc"
 	codes "google.golang.org/grpc/codes"
 	status "google.golang.org/grpc/status"

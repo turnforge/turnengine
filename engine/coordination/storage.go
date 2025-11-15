@@ -1,7 +1,7 @@
 package coordination
 
 import (
-	v1 "github.com/panyam/turnengine/engine/gen/go/turnengine/v1/models"
+	v1 "github.com/turnforge/turnengine/engine/gen/go/turnengine/v1/models"
 )
 
 // Storage interface for coordinator - game-agnostic
