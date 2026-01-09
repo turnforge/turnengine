@@ -37,11 +37,14 @@ func NewFileStorage(storageDir string) *FileStorage {
 func (f *FileStorage) CreateEntity(customId string) (newId string, err error) {
 	if customId != "" {
 		// Entity ID provided - check if it's available
-		if exists, err := f.EntityExists(customId); exists || err != nil {
-			return "", fmt.Errorf("ID check failed or ID already exists: %w", err)
-		} else {
-			return customId, nil
+		exists, err := f.EntityExists(customId)
+		if err != nil {
+			return "", fmt.Errorf("ID check failed: %w", err)
 		}
+		if exists {
+			return "", fmt.Errorf("ID '%s' already exists", customId)
+		}
+		return customId, nil
 	}
 
 	// No entity ID provided, generate a new one
