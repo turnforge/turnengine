@@ -1,12 +1,12 @@
 module github.com/turnforge/turnengine
 
-go 1.24.0
+go 1.26.0
 
 require (
 	connectrpc.com/connect v1.18.1
-	github.com/panyam/goutils v0.1.12
+	github.com/panyam/goutils v0.1.16
 	google.golang.org/grpc v1.74.2
-	google.golang.org/protobuf v1.36.10
+	google.golang.org/protobuf v1.36.11
 )
 
 require (
